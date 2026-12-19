@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="920" height="560" fill="#ffffff"/>
+  <text x="460" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1a1a2e">SIR Epidemic Model — Compartments, Flows, and the Curve</text>
+  <text x="460" y="58" text-anchor="middle" font-size="13" fill="#555">Town of N = 100,000 · infectious period 7 days (γ = 1/7 per day) · R0 = β/γ</text>
+
+  <!-- Compartments -->
+  <g>
+    <rect x="70" y="90" width="200" height="96" rx="10" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+    <text x="170" y="128" text-anchor="middle" font-size="26" font-weight="700" fill="#1565c0">S</text>
+    <text x="170" y="150" text-anchor="middle" font-size="14" font-weight="600" fill="#1a1a2e">Susceptible</text>
+    <text x="170" y="169" text-anchor="middle" font-size="12" fill="#555">healthy, can catch it</text>
+
+    <rect x="360" y="90" width="200" height="96" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+    <text x="460" y="128" text-anchor="middle" font-size="26" font-weight="700" fill="#c62828">I</text>
+    <text x="460" y="150" text-anchor="middle" font-size="14" font-weight="600" fill="#1a1a2e">Infected</text>
+    <text x="460" y="169" text-anchor="middle" font-size="12" fill="#555">sick now, can spread it</text>
+
+    <rect x="650" y="90" width="200" height="96" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+    <text x="750" y="128" text-anchor="middle" font-size="26" font-weight="700" fill="#2e7d32">R</text>
+    <text x="750" y="150" text-anchor="middle" font-size="14" font-weight="600" fill="#1a1a2e">Recovered</text>
+    <text x="750" y="169" text-anchor="middle" font-size="12" fill="#555">immune, out of the game</text>
+  </g>
+
+  <!-- Flows -->
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#333"/>
+    </marker>
+  </defs>
+  <line x1="274" y1="138" x2="352" y2="138" stroke="#333" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="313" y="118" text-anchor="middle" font-size="13" font-weight="600" fill="#c62828">β · S·I / N</text>
+  <text x="313" y="162" text-anchor="middle" font-size="11" fill="#555">new infections</text>
+
+  <line x1="564" y1="138" x2="642" y2="138" stroke="#333" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="603" y="118" text-anchor="middle" font-size="13" font-weight="600" fill="#2e7d32">γ · I</text>
+  <text x="603" y="162" text-anchor="middle" font-size="11" fill="#555">recoveries</text>
+
+  <!-- Intervention lever -->
+  <rect x="215" y="205" width="490" height="34" rx="8" fill="#fff8e1" stroke="#f9a825" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="460" y="227" text-anchor="middle" font-size="13" fill="#6d4c00">Intervention lever: masks / distancing / closures shrink β  →  R0 falls</text>
+
+  <!-- Chart -->
+  <text x="120" y="272" font-size="14" font-weight="700" fill="#1a1a2e">Simultaneous infections I(t), R0 = 2.5</text>
+  <line x1="120" y1="300" x2="120" y2="470" stroke="#999" stroke-width="1.5"/>
+  <line x1="120" y1="470" x2="800" y2="470" stroke="#999" stroke-width="1.5"/>
+  <text x="112" y="474" text-anchor="end" font-size="11" fill="#555">0</text>
+  <text x="112" y="405" text-anchor="end" font-size="11" fill="#555">10k</text>
+  <text x="112" y="337" text-anchor="end" font-size="11" fill="#555">20k</text>
+  <text x="120" y="492" text-anchor="middle" font-size="11" fill="#555">day 0</text>
+  <text x="363" y="492" text-anchor="middle" font-size="11" fill="#555">day 50</text>
+  <text x="606" y="492" text-anchor="middle" font-size="11" fill="#555">day 100</text>
+  <text x="800" y="492" text-anchor="middle" font-size="11" fill="#555">day 140</text>
+
+  <!-- hospital capacity: 500 beds / 5% = 10,000 infected -->
+  <line x1="120" y1="402" x2="800" y2="402" stroke="#f9a825" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="806" y="406" font-size="11" fill="#6d4c00">hospital capacity</text>
+  <text x="806" y="420" font-size="11" fill="#6d4c00">(500 beds @ 5%)</text>
+
+  <polyline fill="none" stroke="#c62828" stroke-width="2.5" points="120,470 130,470 139,470 149,470 159,470 169,469 178,469 188,469 198,468 207,467 217,465 227,463 237,459 246,454 256,447 266,436 275,422 285,403 295,382 305,359 314,337 324,321 334,312 343,311 353,317 363,328 373,342 382,358 392,373 402,387 411,400 421,412 431,422 441,430 450,437 460,443 470,448 479,452 489,455 499,458 509,460 518,462 528,464 538,465 547,466 557,467 567,467 577,468 586,468 596,469 606,469 615,469 625,469 635,469 645,469 654,470 664,470 674,470 683,470 693,470 703,470 713,470 722,470 732,470 742,470 751,470 761,470 771,470 781,470 790,470 800,470"/>
+  <polyline fill="none" stroke="#1565c0" stroke-width="2.5" points="120,470 130,470 139,470 149,470 159,470 169,469 178,469 188,469 198,468 207,467 217,465 227,463 237,459 246,454 256,447 266,436 275,435 285,434 295,433 305,432 314,431 324,431 334,431 343,431 353,431 363,432 373,433 382,434 392,435 402,436 411,437 421,439 431,440 441,442 450,443 460,445 470,446 479,448 489,449 499,451 509,452 518,453 528,454 538,456 547,457 557,458 567,459 577,460 586,460 596,461 606,462 615,463 625,463 635,464 645,464 654,465 664,465 674,466 683,466 693,466 703,467 713,467 722,467 732,467 742,468 751,468 761,468 771,468 781,468 790,469 800,469"/>
+
+  <circle cx="343" cy="311" r="4" fill="#c62828"/>
+  <text x="353" y="305" font-size="12" font-weight="600" fill="#c62828">peak 23,458 — day 45</text>
+  <circle cx="334" cy="431" r="4" fill="#1565c0"/>
+  <text x="344" y="448" font-size="12" font-weight="600" fill="#1565c0">peak 5,744 with β −50% from day 30</text>
+
+  <line x1="120" y1="522" x2="150" y2="522" stroke="#c62828" stroke-width="2.5"/>
+  <text x="158" y="526" font-size="12" fill="#333">no intervention (26 days over capacity)</text>
+  <line x1="470" y1="522" x2="500" y2="522" stroke="#1565c0" stroke-width="2.5"/>
+  <text x="508" y="526" font-size="12" fill="#333">intervention from day 30 (0 days over capacity)</text>
+</svg>
